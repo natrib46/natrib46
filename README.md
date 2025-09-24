@@ -10,4 +10,4 @@ Tenho conhecimento em SQL, Python, Power BI, Tableau, Excel, Figma e Google Anal
 
 Nos meus 4 anos de experiência, atuei principalmente em produto e marketing, com foco em e-commerces. Minha paixão por dados surgiu durante 2 anos como Product Designer, onde minha rotina incluía analisar métricas de produto, conduzir experimentos e gerar insights para priorização e melhoria de features e produtos.
 
-"[Link para meu LinkedIn](www.linkedin.com/in/natalia-rib)"
+"[Link para meu LinkedIn](https://www.linkedin.com/in/natalia-rib)"

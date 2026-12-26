@@ -1,13 +1,21 @@
-# 👩🏻‍💻 Natália Ribeiro
+### Hi, I'm Natalia 👋
 
-## Analista de Dados
+**ServiceNow Certified System Administrator (CSA)** and **Business Analyst** focused on translating complex operational challenges into automated, scalable, and user-centric digital workflows.
 
-Olá! Eu sou a Natália, tenho 22 anos e moro em Taubaté-SP. Sou apaixonada por transformar dados em insights acionáveis e ajudar empresas a tomarem decisões estratégicas.
+Currently at **TotalEnergies**, I drive process optimization and workflow automation within Supply Chain—building practical solutions from requirements gathering to delivery, including a multi-portal **Yard Management System (YMS)** and an automated **material supply / MRP** process.
 
-Atualmente, curso Marketing na Universidade Presbiteriana Mackenzie e recentemente me formei no bootcamp de Análise de Dados da TripleTen. Estou constantemente buscando aprimorar minhas habilidades para entregar análises cada vez mais precisas e relevantes.
+---
 
-Tenho conhecimento em SQL, Python, Power BI, Tableau, Excel, Figma e Google Analytics, e estou sempre me atualizando para aplicar as melhores práticas de análise de dados em projetos de produto e marketing.
+### 🛠️ Platform & Tech Stack
 
-Nos meus 4 anos de experiência, atuei principalmente nas áreas de produto e marketing, com foco em e-commerces. Minha paixão por dados surgiu durante 2 anos como Product Designer, onde minha rotina incluía analisar métricas de produto, conduzir experimentos e gerar insights para priorização e melhoria de features e produtos.
+* **ServiceNow:** ITSM, Service Catalog, Service Portal, Flow Designer, UI Policies, Catalog Client Scripts, SLA Management, ACLs, CMDB Fundamentals, Reporting & Dashboards.
+* **Development & Web:** HTML, CSS, JavaScript, Supabase, Resend, Vercel.
+* **Data & Analytics:** SQL, SQLite, Python, Power BI, Excel / Power Query.
+* **Business Analysis:** Requirements Gathering, User Stories, As-Is / To-Be Process Mapping, Data Governance, UAT, Agile / Scrum.
 
-"[Link para meu LinkedIn](https://www.linkedin.com/in/natalia-rib)"
+---
+
+### 📫 Let's Connect
+
+* **Portfolio:** [nataliaribeiro.dev](https://nataliaribeiro.dev)
+* **LinkedIn:** [linkedin.com/in/natalia-rib](https://www.linkedin.com/in/natalia-rib/)
